@@ -4,9 +4,9 @@
 
 ![Connecting](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527814/ParadoxSTConnectToServiceStatus.png)
 
-![Server Settings](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527824/ParadoxSTServerSettings.png)
-
 ![Connect Status](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527821/ParadoxSTConnectStatus.png)
+
+![Server Settings](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527824/ParadoxSTServerSettings.png)
 
 ![Found Devices](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527815/ParadoxSTFoundDevices.png)
 
