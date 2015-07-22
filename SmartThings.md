@@ -1,7 +1,9 @@
-![Server Setup](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527819/ParadoxSTSetup.png)
-![Server Settings](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527824/ParadoxSTServerSettings.png)
 ![Connect](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527806/ParadoxSTConnect.png)
+![Server Setup](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527819/ParadoxSTSetup.png)
 ![Connecting](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527814/ParadoxSTConnectToServiceStatus.png)
+
+![Server Settings](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527824/ParadoxSTServerSettings.png)
+
 ![Connect Status](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527821/ParadoxSTConnectStatus.png)
 ![Found Devices](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527815/ParadoxSTFoundDevices.png)
 ![Select Smoke Devices](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527825/ParadoxSTSelectSmoke.png)
