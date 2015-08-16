@@ -10,7 +10,7 @@ Finally, you will need to download PhantomJS.exe (v2) from [here](http://phantom
 
 Download the Paradox.WinService zip file from the [Releases](https://github.com/tracstarr/ParadoxAlarmControl/releases) page. 
 
-Next edit your configuration file. [See here](###Config File)
+Next edit your configuration file. [See here](#Config-File)
 
 The executable is a self-hosted web service. As a result, you don't need IIS or anything else installed. You can simply run Paradox.WinService.exe to start the services. 
 
@@ -28,7 +28,7 @@ Download the Paradox.Mono.Daemon.zip file from the [Releases](https://github.com
 
 Extract to a location where your user can run from.
 
-Next edit your configuration file.  [See here](#Config File)
+Next edit your configuration file.  [See here](#Config-File)
 
 Run the application in the background.
 
