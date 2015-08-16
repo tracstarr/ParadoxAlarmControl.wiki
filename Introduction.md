@@ -7,11 +7,3 @@ Paradox Alarm systems have a network connected (LAN/WAN) module called the IP150
 As a result, with this project I've gone about accessing the system through the web front end. It's fairly simple in that I use Selenium and PhantomJS to essentially browse the web portal and control it through code. I read from the javascript variables to obtain status and information about the system. I've been able to read through their javascript code to obtain (most) of the information I needed to understand the data returned. However, I must caution not everything is tested (especially alarm states and trouble states). 
 
 On top of this I've add some simple restful services to control the system. Since my goal was to control via SmartThings, I've tied in some direct webhooks that talk directly to a SmartThings app. 
-
-## Web Services Setup/Installation 
-
-soon
-
-## SmartThings Setup/Installation
-
-soon
