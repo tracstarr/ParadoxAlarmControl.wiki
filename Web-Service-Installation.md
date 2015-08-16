@@ -16,11 +16,11 @@ The executable is a self-hosted web service. As a result, you don't need IIS or 
 
 Alternatively, you can run as a windows service (preferred). To install as a service, place all the release files in a directory, "C:\Paradox" for example. Then, run the following command. 
 
-> "C:\Windows\Microsoft.NET\Framework\v4.0.30319\InstallUtil.exe" "C:\Paradox\Paradox.WinService.exe"
+    "C:\Windows\Microsoft.NET\Framework\v4.0.30319\InstallUtil.exe" "C:\Paradox\Paradox.WinService.exe"
 
 To remove/uninstall as a windows service use the following command.
 
-> "C:\Windows\Microsoft.NET\Framework\v4.0.30319\InstallUtil.exe" /u "C:\Paradox\Paradox.WinService.exe"
+    "C:\Windows\Microsoft.NET\Framework\v4.0.30319\InstallUtil.exe" /u "C:\Paradox\Paradox.WinService.exe"
 
 ## Linux
 
