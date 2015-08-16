@@ -28,7 +28,7 @@ Download the Paradox.Mono.Daemon.zip file from the [Releases](https://github.com
 
 Extract to a location where your user can run from.
 
-Next edit your configuration file. [[See here|Config File]]
+Next edit your configuration file.  [See here](#Config File)
 
 Run the application in the background.
 
@@ -36,7 +36,7 @@ Run the application in the background.
 
 (You can also add to your startup script. Instructions on how to do this will be made available at a later time.)
 
-### Config File [config] ##
+### Config File
 
 First edit the Paradox.WebService.exe.config file. By default the services run on port 8876 and bind to the current IP address of your machine. If you want to change the port, simply edit the **listenOn** key. 
 
