@@ -10,7 +10,7 @@ Finally, you will need to download PhantomJS.exe (v2) from [here](http://phantom
 
 Download the Paradox.WinService zip file from the [Releases](https://github.com/tracstarr/ParadoxAlarmControl/releases) page. 
 
-Next edit your configuration file. [Config File][]
+Next edit your configuration file. [Config File][config]
 
 The executable is a self-hosted web service. As a result, you don't need IIS or anything else installed. You can simply run Paradox.WinService.exe to start the services. 
 
@@ -36,7 +36,7 @@ Run the application in the background.
 
 (You can also add to your startup script. Instructions on how to do this will be made available at a later time.)
 
-### Config File
+### Config File [config] ##
 
 First edit the Paradox.WebService.exe.config file. By default the services run on port 8876 and bind to the current IP address of your machine. If you want to change the port, simply edit the **listenOn** key. 
 
