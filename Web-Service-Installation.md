@@ -34,6 +34,12 @@ Run the application in the background.
 
 > mono Paradox.Mono.Daemon.exe &
 
+####Building on your distro
+
+Make sure you have the latest Mono-Complete packages installed. (>v4 was tested). You will find a file ParadoxIp.Build.msbuildproj in the root directory. Using xbuild you can restore nuget packages, create the default app.config files and build a release.
+
+> xbuild ParadoxIp.Build.msbuildproj
+
 (You can also add to your startup script. Instructions on how to do this will be made available at a later time.)
 
 ### Config File
