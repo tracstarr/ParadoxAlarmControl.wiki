@@ -1,3 +1,5 @@
+****Note, this has been moved to a branch and will no longer be kept up to date with master branch. 
+
 ![Connect](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527806/ParadoxSTConnect.png)
 
 ![Server Setup](http://res.cloudinary.com/tracstarr/image/upload/c_scale,h_400/v1437527819/ParadoxSTSetup.png)
